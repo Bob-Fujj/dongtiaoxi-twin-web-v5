@@ -1,0 +1,198 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "kind": "water", "name": "太湖" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [119.90, 31.32], [120.06, 31.48], [120.24, 31.54], [120.42, 31.46],
+          [120.52, 31.32], [120.47, 31.14], [120.36, 30.96], [120.14, 30.92],
+          [119.96, 30.98], [119.89, 31.15], [119.90, 31.32]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "coast", "name": "中国东南海岸线" },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [120.32, 33.80], [120.75, 33.05], [121.25, 32.38], [121.95, 31.72],
+          [121.92, 31.10], [121.62, 30.84], [121.12, 30.65], [120.78, 30.44],
+          [120.58, 30.30], [120.92, 30.18], [121.35, 30.12], [121.82, 29.96],
+          [121.95, 29.68], [121.85, 29.36], [121.55, 29.04], [121.62, 28.62],
+          [121.48, 28.24], [121.15, 27.95], [120.72, 27.72], [120.55, 27.28],
+          [120.28, 26.88], [119.85, 26.48], [119.62, 25.95], [119.38, 25.42],
+          [118.85, 24.92]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "coast", "name": "舟山群岛" },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [122.02, 30.14], [122.28, 30.12], [122.38, 29.96], [122.14, 29.92], [122.02, 30.14]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "coast", "name": "岱山岛" },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [122.10, 30.34], [122.28, 30.32], [122.24, 30.20], [122.08, 30.24], [122.10, 30.34]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "province", "name": "浙江边界" },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [121.12, 30.65], [120.92, 30.88], [120.48, 30.98], [119.95, 31.12],
+          [119.68, 31.02], [119.42, 30.66], [119.22, 30.22], [118.88, 29.96],
+          [118.45, 29.52], [118.12, 29.18], [118.28, 28.72], [118.56, 28.32],
+          [118.92, 27.85], [119.28, 27.45], [119.72, 27.18], [120.28, 26.88]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "province", "name": "苏沪边界" },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [121.92, 31.10], [121.35, 31.28], [120.95, 31.42], [120.92, 30.88]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "province", "name": "苏皖边界" },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [119.68, 31.02], [119.28, 31.22], [118.92, 31.58], [118.62, 32.02],
+          [118.42, 32.45], [118.58, 32.92]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "province", "name": "皖赣闽边界" },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [118.12, 29.18], [117.78, 29.56], [117.42, 29.98], [116.85, 30.28]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "province", "name": "赣闽边界" },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [118.56, 28.32], [117.95, 27.95], [117.32, 27.45], [116.65, 26.92]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "river_ref", "name": "钱塘江-富春江" },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [119.05, 29.48], [119.48, 29.68], [119.95, 30.05], [120.18, 30.22],
+          [120.42, 30.30], [120.78, 30.44]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "city", "name": "杭州市" },
+      "geometry": { "type": "Point", "coordinates": [120.155, 30.274] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "city", "name": "湖州市" },
+      "geometry": { "type": "Point", "coordinates": [120.088, 30.893] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "city", "name": "嘉兴市" },
+      "geometry": { "type": "Point", "coordinates": [120.755, 30.746] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "city", "name": "绍兴市" },
+      "geometry": { "type": "Point", "coordinates": [120.582, 30.002] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "city", "name": "宁波市" },
+      "geometry": { "type": "Point", "coordinates": [121.550, 29.874] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "city", "name": "台州市" },
+      "geometry": { "type": "Point", "coordinates": [121.421, 28.656] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "city", "name": "温州市" },
+      "geometry": { "type": "Point", "coordinates": [120.699, 27.994] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "city", "name": "舟山" },
+      "geometry": { "type": "Point", "coordinates": [122.207, 29.985] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "city", "name": "上海市" },
+      "geometry": { "type": "Point", "coordinates": [121.473, 31.230] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "city", "name": "苏州市" },
+      "geometry": { "type": "Point", "coordinates": [120.585, 31.299] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "city", "name": "南京市" },
+      "geometry": { "type": "Point", "coordinates": [118.797, 32.060] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "city", "name": "宣城市" },
+      "geometry": { "type": "Point", "coordinates": [118.759, 30.941] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "city", "name": "黄山市" },
+      "geometry": { "type": "Point", "coordinates": [118.337, 29.715] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "sea", "name": "太湖" },
+      "geometry": { "type": "Point", "coordinates": [120.20, 31.22] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "sea", "name": "杭州湾" },
+      "geometry": { "type": "Point", "coordinates": [121.18, 30.40] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "sea", "name": "东海" },
+      "geometry": { "type": "Point", "coordinates": [123.35, 29.10] }
+    }
+  ]
+}

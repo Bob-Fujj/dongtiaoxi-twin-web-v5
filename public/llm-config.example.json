@@ -1,0 +1,7 @@
+{
+  "_说明": "LLM 接入配置模板。复制为 public/llm-config.json 并填入你自己的 key 后刷新页面即生效；当 key 非空时本文件优先于界面⚙配置。provider 可选 local / hunyuan / qwen / gpt / ds。baseUrl 留空则按 provider 默认地址。public/llm-config.json 已被 .gitignore 排除，勿提交真实 key。",
+  "provider": "qwen",
+  "baseUrl": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+  "key": "",
+  "model": "qwen-max"
+}

@@ -1,0 +1,93 @@
+{
+  "schemaVersion": "4.0.0",
+  "updatedAt": "2026-12-11 13:56:02",
+  "policyNote": "实时主线默认仅预跑 FC-NORMAL-24H（机理+AI）；历史典型洪水支持机理+AI双预存槽位",
+  "scenarios": {
+    "FC-NORMAL-24H": {
+      "scenarioId": "FC-NORMAL-24H",
+      "engines": {
+        "mech": {
+          "ready": true,
+          "taskId": "cc3f711cfca042d9b5d8f643b8f79710",
+          "computedAt": "2026-12-11 12:08:36",
+          "horizonHours": 24,
+          "startTime": "2026-12-10 15:00:00",
+          "endTime": "2026-12-11 15:00:00"
+        },
+        "ai": {
+          "ready": true,
+          "taskId": "7dbf8da3cd8145768578f972ab89d81e",
+          "computedAt": "2026-12-11 11:51:17",
+          "horizonHours": 24,
+          "startTime": "2026-12-10 15:00:00",
+          "endTime": "2026-12-11 15:00:00"
+        }
+      }
+    },
+    "HIS-1999": {
+      "scenarioId": "HIS-1999",
+      "engines": {
+        "ai": {
+          "ready": true,
+          "taskId": "28a0785b0f924e5d829b4c05cbc23d7e",
+          "computedAt": "2026-12-11 13:56:02",
+          "horizonHours": 72,
+          "startTime": "1999-06-27 08:00:00",
+          "endTime": "1999-06-30 08:00:00"
+        }
+      }
+    },
+    "HIS-2013": {
+      "scenarioId": "HIS-2013",
+      "engines": {
+        "ai": {
+          "ready": true,
+          "taskId": "fc893a9a6c4f46fb8cf0b57b55bd01d6",
+          "computedAt": "2026-12-11 12:14:44",
+          "horizonHours": 48,
+          "startTime": "2013-10-06 08:00:00",
+          "endTime": "2013-10-08 08:00:00"
+        }
+      }
+    },
+    "HIS-2019": {
+      "scenarioId": "HIS-2019",
+      "engines": {
+        "ai": {
+          "ready": true,
+          "taskId": "5f0fee743de74df39b3631ea1d723b46",
+          "computedAt": "2026-12-11 12:15:10",
+          "horizonHours": 48,
+          "startTime": "2019-08-09 08:00:00",
+          "endTime": "2019-08-11 08:00:00"
+        }
+      }
+    },
+    "HIS-2021": {
+      "scenarioId": "HIS-2021",
+      "engines": {
+        "ai": {
+          "ready": true,
+          "taskId": "5e723a5739764cdfa694d4ab1639d10e",
+          "computedAt": "2026-12-11 11:53:35",
+          "horizonHours": 72,
+          "startTime": "2021-07-24 08:00:00",
+          "endTime": "2021-07-27 08:00:00"
+        }
+      }
+    },
+    "HIS-2026": {
+      "scenarioId": "HIS-2026",
+      "engines": {
+        "ai": {
+          "ready": true,
+          "taskId": "8d8117600bc14885b4c9625162f3a1c9",
+          "computedAt": "2026-12-11 11:54:05",
+          "horizonHours": 72,
+          "startTime": "2026-08-12 08:00:00",
+          "endTime": "2026-08-15 08:00:00"
+        }
+      }
+    }
+  }
+}

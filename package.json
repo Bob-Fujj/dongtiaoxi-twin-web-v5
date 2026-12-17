@@ -1,0 +1,32 @@
+{
+  "name": "dongtiaoxi-basin-model-v5",
+  "version": "5.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 5183 --host",
+    "build": "vue-tsc --noEmit && vite build",
+    "preview": "vite preview --port 5183 --host",
+    "server": "python3 -m server.app",
+    "data:build": "python3 server/scripts/build_v4_data.py",
+    "lut:build": "python3 server/scripts/build_anuga_lut.py",
+    "model:precompute": "python3 server/scripts/precompute_v4_models.py"
+  },
+  "dependencies": {
+    "@fontsource/rajdhani": "^5.1.0",
+    "docx": "^9.0.2",
+    "echarts": "^5.5.1",
+    "maplibre-gl": "^4.7.1",
+    "pinia": "^2.2.4",
+    "three": "^0.169.0",
+    "vue": "^3.5.12",
+    "vue-router": "^4.4.5"
+  },
+  "devDependencies": {
+    "@types/three": "^0.169.0",
+    "@vitejs/plugin-vue": "^5.1.4",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.9",
+    "vue-tsc": "^2.1.6"
+  }
+}

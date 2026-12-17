@@ -1,0 +1,19 @@
+# 依赖与构建产物
+node_modules
+dist/
+.vite-cache/
+*.log
+
+# Python 后端运行时缓存与原始抓取大文件
+__pycache__/
+*.py[cod]
+server/cache/
+
+# 编辑器 / 系统
+.DS_Store
+.idea/
+.vscode/
+
+# 本机 LLM 密钥：public/llm-config.json 内含真实 key，禁止提交
+# 需要本地接大模型时，复制 public/llm-config.example.json 为 public/llm-config.json 并自行填写
+public/llm-config.json

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "4.0.0",
+  "width": 2240,
+  "height": 4096,
+  "projection": "mercator",
+  "nCells": 322176,
+  "nVertices": 163688,
+  "coveredPixels": 1569157,
+  "bbox": [
+    119.777417,
+    30.244209,
+    120.123692,
+    30.865787
+  ],
+  "totalMeshAreaKm2": 392.55,
+  "perennialChannelCells": 7791,
+  "perennialChannelAreaKm2": 5.14,
+  "nhCells": 3812,
+  "nhAreaKm2": 4.61,
+  "bhCells": 5486,
+  "bhAreaKm2": 6.58
+}

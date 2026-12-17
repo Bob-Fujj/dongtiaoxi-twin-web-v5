@@ -1,0 +1,424 @@
+{
+  "schemaVersion": "4.0.0",
+  "isolationRule": "历史典型洪水仅在「历史复盘」模式按需加载，严禁作为平台默认实时启动态",
+  "evolutionTimeline": [
+    {
+      "year": 1999,
+      "text": "被动应急分洪 → 确立南/北湖联合运用格局",
+      "tone": "amber"
+    },
+    {
+      "year": 2013,
+      "text": "水库调蓄 + 北湖两路分洪 → 预报驱动调度雏形",
+      "tone": "blue"
+    },
+    {
+      "year": 2019,
+      "text": "台风前联合预泄腾库常态化 → 主动防御",
+      "tone": "cyan"
+    },
+    {
+      "year": 2026,
+      "text": "抢抓洪峰前56h窗口 · 北湖6孔全开 → 预报精准联合调度",
+      "tone": "green"
+    }
+  ],
+  "overallSummary": "东苕溪防洪调度由早期“被动超保分洪”演进为“水文气象耦合预报驱动的精准联合调度”；核心短板集中在双峰雨型间歇期滚动腾库与滞洪容积上限。",
+  "items": [
+    {
+      "schemaVersion": "4.0.0",
+      "eventId": "HIS-2026",
+      "name": "2026·8 白海豚 · 苕溪第1号洪水",
+      "year": 2026,
+      "rainKind": "typhoon",
+      "dataSource": "historical-reconstructed",
+      "pendingRealArchiveNote": "待水雨情数据库组（高老师团队）提供真实逐时雨量与断面/工情实测曲线后原位替换",
+      "startTime": "2026-08-12 08:00:00",
+      "durationHours": 72,
+      "peakAtRatio": 0.62,
+      "doublePeak": true,
+      "totals": {
+        "QS": 312.0,
+        "STZ": 285.0,
+        "SL": 298.0,
+        "PL": 206.7,
+        "basinMean": 275.4
+      },
+      "observedPeaks": {
+        "PY": {
+          "stationId": "PY",
+          "name": "瓶窑站",
+          "peakLevelM": 7.69,
+          "peakTime": "2026-08-15 02:30"
+        }
+      },
+      "summary": "台风“白海豚”持续强降雨，流域累计面雨量206.7mm；8-10 01:40 瓶窑5.66m编号洪水，08:30 北湖6孔全开525m³/s分洪；8-15 02:30 瓶窑洪峰7.69m，破1999年7.34m纪录。",
+      "highlights": [
+        "瓶窑洪峰 7.69 m（2026-08-15 02:30）",
+        "北湖分洪闸 6 孔全开 · 525 m³/s",
+        "四岭超汛限 +9.75 m · 水涛庄 +6.64 m · 青山 +7.12 m",
+        "西险大塘“百米一人”巡塘查险确保杭嘉湖安全"
+      ],
+      "dispatchReview": {
+        "keyActions": "北湖6孔525m³/s全开分洪 · 上游三库联合拦蓄错峰",
+        "timingVerdict": "洪峰前56h果断启用北湖 · 时机精准",
+        "score": 93,
+        "improvementAdvice": "破纪录洪水下调度已近最优；建议后续推进滞洪区扩容与二峰前滚动腾库"
+      },
+      "typhoonTrack": {
+        "typhoonId": "baihaitun",
+        "name": "2026 白海豚（强台风）",
+        "landfall": "浙中沿海登陆",
+        "landfallPoint": [
+          121.65,
+          29.45
+        ],
+        "trackPoints": [
+          {
+            "lon": 125.6,
+            "lat": 26.1,
+            "time": "08-06 08",
+            "windScale": 13
+          },
+          {
+            "lon": 124.5,
+            "lat": 27.1,
+            "time": "08-07 08",
+            "windScale": 14
+          },
+          {
+            "lon": 123.3,
+            "lat": 28.1,
+            "time": "08-08 08",
+            "windScale": 15
+          },
+          {
+            "lon": 122.3,
+            "lat": 28.9,
+            "time": "08-09 08",
+            "windScale": 15
+          },
+          {
+            "lon": 121.65,
+            "lat": 29.45,
+            "time": "08-10 02",
+            "windScale": 14
+          },
+          {
+            "lon": 121.15,
+            "lat": 30.05,
+            "time": "08-10 14",
+            "windScale": 13
+          },
+          {
+            "lon": 120.65,
+            "lat": 30.55,
+            "time": "08-11 08",
+            "windScale": 11
+          },
+          {
+            "lon": 120.22,
+            "lat": 30.92,
+            "time": "08-12 08",
+            "windScale": 9
+          },
+          {
+            "lon": 119.88,
+            "lat": 31.38,
+            "time": "08-13 08",
+            "windScale": 8
+          }
+        ]
+      }
+    },
+    {
+      "schemaVersion": "4.0.0",
+      "eventId": "HIS-1999",
+      "name": "1999·6·30 太湖流域梅雨特大洪水",
+      "year": 1999,
+      "rainKind": "meiyu",
+      "dataSource": "historical-reconstructed",
+      "pendingRealArchiveNote": "待水雨情数据库组（高老师团队）提供真实逐时雨量与断面/工情实测曲线后原位替换",
+      "startTime": "1999-06-27 08:00:00",
+      "durationHours": 72,
+      "peakAtRatio": 0.66,
+      "doublePeak": false,
+      "totals": {
+        "QS": 335.0,
+        "STZ": 300.0,
+        "SL": 288.0,
+        "PL": 310.0,
+        "basinMean": 308.2
+      },
+      "observedPeaks": {
+        "PY": {
+          "stationId": "PY",
+          "name": "瓶窑站",
+          "peakLevelM": 7.34,
+          "peakTime": "1999-06-30 14:00"
+        }
+      },
+      "summary": "太湖流域典型集中梅雨暴雨，瓶窑站洪峰达7.34m（保持27年纪录至2026年）；南湖、北湖滞洪区全部启用，德清大闸等口门全力东泄入太湖，保杭州主城安全。",
+      "highlights": [
+        "瓶窑洪峰 7.34 m（1999-06-30）",
+        "南湖 + 北湖两大滞洪区全部启用",
+        "德清大闸等口门全力东泄入太湖"
+      ],
+      "dispatchReview": {
+        "keyActions": "南湖+北湖全启用 · 德清大闸东泄",
+        "timingVerdict": "被动应急启用偏晚 · 保证水位已超",
+        "score": 82,
+        "improvementAdvice": "若基于预报提前 6h 启用南湖分洪，瓶窑峰值可再削减约 0.20 m"
+      },
+      "typhoonTrack": null
+    },
+    {
+      "schemaVersion": "4.0.0",
+      "eventId": "HIS-2013",
+      "name": "2013·10 菲特台风残余环流特大暴雨",
+      "year": 2013,
+      "rainKind": "typhoon",
+      "dataSource": "historical-reconstructed",
+      "pendingRealArchiveNote": "待水雨情数据库组（高老师团队）提供真实逐时雨量与断面/工情实测曲线后原位替换",
+      "startTime": "2013-10-06 08:00:00",
+      "durationHours": 48,
+      "peakAtRatio": 0.6,
+      "doublePeak": true,
+      "totals": {
+        "QS": 268.0,
+        "STZ": 236.0,
+        "SL": 246.0,
+        "PL": 322.0,
+        "basinMean": 268.0
+      },
+      "observedPeaks": {
+        "PY": {
+          "stationId": "PY",
+          "name": "瓶窑站",
+          "peakLevelM": 6.98,
+          "peakTime": "2013-10-08 06:00"
+        }
+      },
+      "summary": "台风“菲特”残余环流与冷空气结合致杭嘉湖平原特大暴雨（平原雨量大于山区）；经上游水库拦蓄后启用北湖“两路分洪”保障瓶窑与西险大塘安全。",
+      "highlights": [
+        "北湖“两路分洪”（北湖闸 + 庄村闸联合进洪）",
+        "平原区间面雨量（322mm）反超上游山区"
+      ],
+      "dispatchReview": {
+        "keyActions": "水库拦蓄 + 北湖两路分洪（北湖闸+庄村闸）",
+        "timingVerdict": "水库调蓄后精准分洪 · 时机合理",
+        "score": 88,
+        "improvementAdvice": "平原高水位顶托期德清大闸抢排开度可提前再增 10%"
+      },
+      "typhoonTrack": null
+    },
+    {
+      "schemaVersion": "4.0.0",
+      "eventId": "HIS-2019",
+      "name": "2019·8 利奇马超强台风暴雨洪水",
+      "year": 2019,
+      "rainKind": "typhoon",
+      "dataSource": "historical-reconstructed",
+      "pendingRealArchiveNote": "待水雨情数据库组（高老师团队）提供真实逐时雨量与断面/工情实测曲线后原位替换",
+      "startTime": "2019-08-09 08:00:00",
+      "durationHours": 48,
+      "peakAtRatio": 0.58,
+      "doublePeak": false,
+      "totals": {
+        "QS": 236.0,
+        "STZ": 208.0,
+        "SL": 214.0,
+        "PL": 262.0,
+        "basinMean": 230.0
+      },
+      "observedPeaks": {
+        "PY": {
+          "stationId": "PY",
+          "name": "瓶窑站",
+          "peakLevelM": 6.82,
+          "peakTime": "2019-08-11 02:00"
+        }
+      },
+      "summary": "超强台风“利奇马”纵穿浙江，临安山区形成强暴雨中心、源短流急；依托上游三库提前预泄腾库与北湖适时分洪平稳渡峰。",
+      "highlights": [
+        "临安山区暴雨中心 · 汇流极快",
+        "台风登陆前三大水库联合预泄腾库"
+      ],
+      "dispatchReview": {
+        "keyActions": "三库提前预泄腾库 + 北湖适时分洪",
+        "timingVerdict": "预泄腾库充分 · 主动防御标杆",
+        "score": 90,
+        "improvementAdvice": "维持登陆前 24~36h 预泄机制"
+      },
+      "typhoonTrack": {
+        "typhoonId": "lekima",
+        "name": "2019 利奇马（超强台风）",
+        "landfall": "温岭登陆",
+        "landfallPoint": [
+          121.38,
+          28.36
+        ],
+        "trackPoints": [
+          {
+            "lon": 125.1,
+            "lat": 25.4,
+            "time": "08-08 20",
+            "windScale": 16
+          },
+          {
+            "lon": 123.9,
+            "lat": 26.4,
+            "time": "08-09 02",
+            "windScale": 17
+          },
+          {
+            "lon": 122.8,
+            "lat": 27.3,
+            "time": "08-09 10",
+            "windScale": 17
+          },
+          {
+            "lon": 121.9,
+            "lat": 28.0,
+            "time": "08-09 20",
+            "windScale": 16
+          },
+          {
+            "lon": 121.38,
+            "lat": 28.36,
+            "time": "08-10 01:45",
+            "windScale": 16
+          },
+          {
+            "lon": 120.85,
+            "lat": 29.15,
+            "time": "08-10 08",
+            "windScale": 13
+          },
+          {
+            "lon": 120.32,
+            "lat": 29.92,
+            "time": "08-10 20",
+            "windScale": 11
+          },
+          {
+            "lon": 119.95,
+            "lat": 30.58,
+            "time": "08-11 08",
+            "windScale": 9
+          },
+          {
+            "lon": 119.62,
+            "lat": 31.35,
+            "time": "08-11 20",
+            "windScale": 8
+          }
+        ]
+      }
+    },
+    {
+      "schemaVersion": "4.0.0",
+      "eventId": "HIS-2021",
+      "name": "2021·7 烟花慢速双登陆台风洪水",
+      "year": 2021,
+      "rainKind": "typhoon",
+      "dataSource": "historical-reconstructed",
+      "pendingRealArchiveNote": "待水雨情数据库组（高老师团队）提供真实逐时雨量与断面/工情实测曲线后原位替换",
+      "startTime": "2021-07-24 08:00:00",
+      "durationHours": 72,
+      "peakAtRatio": 0.64,
+      "doublePeak": true,
+      "totals": {
+        "QS": 286.0,
+        "STZ": 252.0,
+        "SL": 262.0,
+        "PL": 330.0,
+        "basinMean": 282.5
+      },
+      "observedPeaks": {
+        "PY": {
+          "stationId": "PY",
+          "name": "瓶窑站",
+          "peakLevelM": 7.12,
+          "peakTime": "2021-07-27 04:00"
+        }
+      },
+      "summary": "台风“烟花”移速极慢、二次登陆，流域遭遇长历时双峰强降雨且下游平原河网高水位顶托；通过水库拦蓄错峰、北湖分洪与德清大闸候潮下泄协同处置。",
+      "highlights": [
+        "台风移速慢 · 72h 持续双峰降雨",
+        "下游太湖与平原河网高水位严重顶托"
+      ],
+      "dispatchReview": {
+        "keyActions": "水库拦蓄错峰 + 北湖分洪 + 德清大闸下泄",
+        "timingVerdict": "首峰拦蓄有效 · 二峰前腾库窗口不足",
+        "score": 79,
+        "improvementAdvice": "针对慢速双峰台风，应在两峰间歇期利用预报窗口滚动预泄腾库"
+      },
+      "typhoonTrack": {
+        "typhoonId": "infa",
+        "name": "2021 烟花（台风·慢速）",
+        "landfall": "舟山/平湖二次登陆",
+        "landfallPoint": [
+          121.18,
+          30.65
+        ],
+        "trackPoints": [
+          {
+            "lon": 125.4,
+            "lat": 26.8,
+            "time": "07-23 08",
+            "windScale": 14
+          },
+          {
+            "lon": 124.2,
+            "lat": 27.8,
+            "time": "07-24 00",
+            "windScale": 14
+          },
+          {
+            "lon": 123.1,
+            "lat": 28.9,
+            "time": "07-24 14",
+            "windScale": 13
+          },
+          {
+            "lon": 122.4,
+            "lat": 29.7,
+            "time": "07-25 06",
+            "windScale": 13
+          },
+          {
+            "lon": 122.1,
+            "lat": 30.0,
+            "time": "07-25 12:30",
+            "windScale": 13
+          },
+          {
+            "lon": 121.4,
+            "lat": 30.45,
+            "time": "07-26 04",
+            "windScale": 12
+          },
+          {
+            "lon": 121.18,
+            "lat": 30.65,
+            "time": "07-26 09:50",
+            "windScale": 12
+          },
+          {
+            "lon": 120.75,
+            "lat": 30.88,
+            "time": "07-27 08",
+            "windScale": 10
+          },
+          {
+            "lon": 120.32,
+            "lat": 31.18,
+            "time": "07-28 08",
+            "windScale": 8
+          }
+        ]
+      }
+    }
+  ]
+}

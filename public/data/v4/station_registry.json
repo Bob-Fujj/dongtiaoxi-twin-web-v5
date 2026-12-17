@@ -1,0 +1,962 @@
+{
+  "schemaVersion": "4.0.0",
+  "generatedAt": "2026-12-11 11:48:15",
+  "elevationDatum": {
+    "current": "1985国家高程基准（暂按省水情网特征水位一致基准）",
+    "datumOffsetM": 0.0,
+    "pendingConfirmation": "待水科院最终确认二维网格 elevation_c 是否存在吴淞基面差值"
+  },
+  "coreNodeIds": [
+    "QS",
+    "STZ",
+    "SL",
+    "DHK",
+    "PY",
+    "YH",
+    "CL",
+    "PB",
+    "HJ",
+    "WJB",
+    "DQJ",
+    "OUT",
+    "BH",
+    "NH",
+    "ZC",
+    "DQ"
+  ],
+  "mechControllableGateIds": [
+    "BH",
+    "NH",
+    "ZC",
+    "DQ",
+    "LS"
+  ],
+  "stationCount": 26,
+  "rainStationCount": 372,
+  "stations": [
+    {
+      "stationId": "QS",
+      "name": "青山水库",
+      "category": "reservoir",
+      "isCoreNode": true,
+      "river": "南苕溪",
+      "subbasin": "QS",
+      "county": "临安区",
+      "lon": 119.77737,
+      "lat": 30.24074,
+      "thresholds": {
+        "floodLimit": 25.0,
+        "normal": 23.16,
+        "warn": 30.5,
+        "guar": 32.8
+      },
+      "reservoirSpec": {
+        "totalCapacityWm3": 21500,
+        "surfaceAreaM2": 9500000,
+        "maxDischargeM3s": 300
+      },
+      "aliases": {
+        "nodeKey": "QS",
+        "legacyCode": "qingshan",
+        "platformCode": "63000600",
+        "waterNowKey": "QS_RSV",
+        "mechModelKey": "qingshan",
+        "aiModelKey": "qingshan"
+      },
+      "modelCoverage": {
+        "mech": "input+m3_output",
+        "ai": "input_only"
+      }
+    },
+    {
+      "stationId": "STZ",
+      "name": "水涛庄水库",
+      "category": "reservoir",
+      "isCoreNode": true,
+      "river": "中苕溪",
+      "subbasin": "STZ",
+      "county": "余杭区",
+      "lon": 119.7023,
+      "lat": 30.34843,
+      "thresholds": {
+        "floodLimit": 141.17,
+        "normal": 143.0,
+        "warn": 145.0,
+        "guar": 147.8
+      },
+      "reservoirSpec": {
+        "totalCapacityWm3": 3060,
+        "surfaceAreaM2": 900000,
+        "maxDischargeM3s": 120
+      },
+      "aliases": {
+        "nodeKey": "STZ",
+        "legacyCode": "shuitao",
+        "platformCode": "63002550",
+        "mechModelKey": "shuitaozhuang",
+        "aiModelKey": "shuitaozhuang"
+      },
+      "modelCoverage": {
+        "mech": "input+m3_output",
+        "ai": "input_only"
+      }
+    },
+    {
+      "stationId": "SL",
+      "name": "四岭水库",
+      "category": "reservoir",
+      "isCoreNode": true,
+      "river": "北苕溪",
+      "subbasin": "SL",
+      "county": "余杭区",
+      "lon": 119.77509,
+      "lat": 30.42199,
+      "thresholds": {
+        "floodLimit": 72.21,
+        "normal": 73.69,
+        "warn": 75.5,
+        "guar": 78.0
+      },
+      "reservoirSpec": {
+        "totalCapacityWm3": 2868,
+        "surfaceAreaM2": 800000,
+        "maxDischargeM3s": 150
+      },
+      "aliases": {
+        "nodeKey": "SL",
+        "legacyCode": "siling",
+        "platformCode": "63003100",
+        "waterNowKey": "SL_RSV",
+        "mechModelKey": "siling",
+        "aiModelKey": "siling"
+      },
+      "modelCoverage": {
+        "mech": "input+m3_output",
+        "ai": "input_only"
+      }
+    },
+    {
+      "stationId": "DHK",
+      "name": "对河口水库",
+      "category": "reservoir",
+      "isCoreNode": true,
+      "river": "西险支流/德清区间",
+      "subbasin": "SL",
+      "county": "德清县",
+      "lon": 119.87429,
+      "lat": 30.53067,
+      "thresholds": {
+        "floodLimit": 50.2,
+        "normal": 52.0,
+        "warn": 53.5,
+        "guar": 55.8
+      },
+      "reservoirSpec": {
+        "totalCapacityWm3": 11600,
+        "surfaceAreaM2": 2800000,
+        "maxDischargeM3s": 160
+      },
+      "aliases": {
+        "nodeKey": "DHK",
+        "legacyCode": "duihekou",
+        "platformCode": "63003200"
+      },
+      "modelCoverage": {
+        "mech": "local-derived",
+        "ai": "local-derived"
+      }
+    },
+    {
+      "stationId": "PY",
+      "name": "瓶窑站",
+      "category": "section",
+      "isCoreNode": true,
+      "river": "东苕溪干流",
+      "subbasin": "PL",
+      "county": "余杭区",
+      "lon": 119.96614,
+      "lat": 30.398,
+      "thresholds": {
+        "warn": 5.66,
+        "guar": 6.66,
+        "histMaxLevel": 7.69,
+        "histMaxFlow": 795.0
+      },
+      "zqCurve": {
+        "type": "power",
+        "z0": 1.92,
+        "a": 0.0658,
+        "b": 0.7,
+        "baseflowM3s": 10.5,
+        "calibrated": false
+      },
+      "aliases": {
+        "nodeKey": "PY",
+        "legacyCode": "63001200",
+        "platformCode": "63001200",
+        "waterNowKey": "PY_SEC",
+        "mechModelKey": "瓶窑",
+        "aiModelKey": "瓶窑"
+      },
+      "modelCoverage": {
+        "mech": "real-mech",
+        "ai": "real-ai"
+      }
+    },
+    {
+      "stationId": "YH",
+      "name": "余杭站",
+      "category": "section",
+      "isCoreNode": true,
+      "river": "南苕溪",
+      "subbasin": "QS",
+      "county": "余杭区",
+      "lon": 119.92571,
+      "lat": 30.27589,
+      "thresholds": {
+        "warn": 7.16,
+        "guar": 8.66,
+        "histMaxLevel": 9.37
+      },
+      "zqCurve": {
+        "type": "power",
+        "z0": 3.2,
+        "a": 0.086,
+        "b": 0.7,
+        "baseflowM3s": 6.5,
+        "calibrated": false
+      },
+      "aliases": {
+        "nodeKey": "YH",
+        "legacyCode": "63001000",
+        "platformCode": "63001000",
+        "waterNowKey": "YH_STA",
+        "mechModelKey": "余杭",
+        "aiModelKey": "余杭"
+      },
+      "modelCoverage": {
+        "mech": "real-mech",
+        "ai": "real-ai"
+      }
+    },
+    {
+      "stationId": "CL",
+      "name": "长乐站",
+      "category": "section",
+      "isCoreNode": true,
+      "river": "中苕溪",
+      "subbasin": "STZ",
+      "county": "余杭区",
+      "lon": 119.84877,
+      "lat": 30.33649,
+      "thresholds": {
+        "warn": 7.0,
+        "guar": 8.0
+      },
+      "zqCurve": {
+        "type": "power",
+        "z0": 3.65,
+        "a": 0.082,
+        "b": 0.7,
+        "calibrated": false
+      },
+      "aliases": {
+        "nodeKey": "CL",
+        "legacyCode": "63002600",
+        "platformCode": "63002600",
+        "mechModelKey": "长乐",
+        "aiModelKey": "长乐"
+      },
+      "modelCoverage": {
+        "mech": "real-mech",
+        "ai": "real-ai"
+      }
+    },
+    {
+      "stationId": "PB",
+      "name": "潘板站",
+      "category": "section",
+      "isCoreNode": true,
+      "river": "北苕溪",
+      "subbasin": "SL",
+      "county": "余杭区",
+      "lon": 119.87241,
+      "lat": 30.38773,
+      "thresholds": {
+        "warn": 8.0,
+        "guar": 9.0
+      },
+      "zqCurve": {
+        "type": "power",
+        "z0": 3.85,
+        "a": 0.088,
+        "b": 0.7,
+        "calibrated": false
+      },
+      "aliases": {
+        "nodeKey": "PB",
+        "legacyCode": "63023990",
+        "platformCode": "63023990",
+        "mechModelKey": "潘板",
+        "aiModelKey": "潘板"
+      },
+      "modelCoverage": {
+        "mech": "real-mech",
+        "ai": "real-ai"
+      }
+    },
+    {
+      "stationId": "HJ",
+      "name": "何家陡门站",
+      "category": "section",
+      "isCoreNode": true,
+      "river": "三苕汇口",
+      "subbasin": "PL",
+      "county": "余杭区",
+      "lon": 119.94781,
+      "lat": 30.34348,
+      "thresholds": {
+        "warn": 5.8,
+        "guar": 6.8
+      },
+      "zqCurve": {
+        "type": "power",
+        "z0": 1.5,
+        "a": 0.068,
+        "b": 0.7,
+        "calibrated": false
+      },
+      "aliases": {
+        "nodeKey": "HJ",
+        "legacyCode": "20220113",
+        "platformCode": "63001100",
+        "aiModelKey": "何家陡门"
+      },
+      "modelCoverage": {
+        "mech": "mesh-derived",
+        "ai": "real-ai"
+      }
+    },
+    {
+      "stationId": "WJB",
+      "name": "汪家埠站",
+      "category": "section",
+      "isCoreNode": true,
+      "river": "南苕溪上游",
+      "subbasin": "QS",
+      "county": "余杭区",
+      "lon": 119.87654,
+      "lat": 30.2605,
+      "thresholds": {
+        "warn": 7.8,
+        "guar": 9.0
+      },
+      "zqCurve": {
+        "type": "power",
+        "z0": 3.8,
+        "a": 0.085,
+        "b": 0.7,
+        "calibrated": false
+      },
+      "aliases": {
+        "nodeKey": "WJB",
+        "legacyCode": "20191011",
+        "platformCode": "6301AK58"
+      },
+      "modelCoverage": {
+        "mech": "local-derived",
+        "ai": "local-derived"
+      }
+    },
+    {
+      "stationId": "DQJ",
+      "name": "德清交界口",
+      "category": "section",
+      "isCoreNode": true,
+      "river": "东苕溪干流·余德交界",
+      "subbasin": "PL",
+      "county": "德清县",
+      "lon": 120.06069,
+      "lat": 30.483,
+      "thresholds": {
+        "warn": 4.6,
+        "guar": 5.6
+      },
+      "zqCurve": {
+        "type": "power",
+        "z0": 1.2,
+        "a": 0.058,
+        "b": 0.7,
+        "calibrated": false
+      },
+      "aliases": {
+        "nodeKey": "DQJ",
+        "legacyCode": "3483",
+        "platformCode": "63001300"
+      },
+      "modelCoverage": {
+        "mech": "mesh-derived",
+        "ai": "mesh-derived"
+      }
+    },
+    {
+      "stationId": "OUT",
+      "name": "杭长桥出口",
+      "category": "section",
+      "isCoreNode": true,
+      "river": "导流港·流域出口",
+      "subbasin": "PL",
+      "county": "吴兴区",
+      "lon": 120.074,
+      "lat": 30.864,
+      "thresholds": {
+        "warn": 2.66,
+        "guar": 3.16
+      },
+      "zqCurve": {
+        "type": "power",
+        "z0": 1.1,
+        "a": 0.052,
+        "b": 0.7,
+        "baseflowM3s": 12.0,
+        "calibrated": false
+      },
+      "aliases": {
+        "nodeKey": "OUT",
+        "legacyCode": "OUT",
+        "platformCode": "63002400"
+      },
+      "modelCoverage": {
+        "mech": "mesh-derived",
+        "ai": "mesh-derived"
+      }
+    },
+    {
+      "stationId": "BH",
+      "name": "北湖分洪闸",
+      "category": "gate_detention",
+      "isCoreNode": true,
+      "river": "东苕溪·北湖滞洪区",
+      "subbasin": "PL",
+      "county": "余杭区",
+      "lon": 119.91437,
+      "lat": 30.3483,
+      "thresholds": {
+        "warn": 6.3,
+        "guar": 6.66
+      },
+      "gateSpec": {
+        "controllableInMech": true,
+        "holes": 6,
+        "maxOpeningM": 4.5,
+        "maxDischargeM3s": 525,
+        "detentionName": "北湖滞洪区",
+        "detentionAreaKm2": 5.3,
+        "detentionCapacityWm3": 2050,
+        "triggerPyLevelM": 6.66,
+        "detentionPlatformCode": "63002701"
+      },
+      "aliases": {
+        "nodeKey": "BH",
+        "legacyCode": "BH",
+        "hydroLegacyCode": "63002700",
+        "platformCode": "63002700",
+        "mechModelKey": "BH"
+      },
+      "modelCoverage": {
+        "mech": "real-mech+mesh-derived",
+        "ai": "mesh-derived"
+      }
+    },
+    {
+      "stationId": "NH",
+      "name": "南湖分洪闸",
+      "category": "gate_detention",
+      "isCoreNode": true,
+      "river": "南苕溪·南湖滞洪区",
+      "subbasin": "QS",
+      "county": "余杭区",
+      "lon": 119.90702,
+      "lat": 30.2668,
+      "thresholds": {
+        "warn": 6.7,
+        "guar": 7.4
+      },
+      "gateSpec": {
+        "controllableInMech": true,
+        "holes": 3,
+        "maxOpeningM": 3.5,
+        "maxDischargeM3s": 180,
+        "detentionName": "南湖滞洪区",
+        "detentionAreaKm2": 4.96,
+        "detentionCapacityWm3": 2413,
+        "triggerYhLevelM": 7.4,
+        "detentionPlatformCode": "63002501"
+      },
+      "aliases": {
+        "nodeKey": "NH",
+        "legacyCode": "NH",
+        "platformCode": "63002500",
+        "mechModelKey": "NH"
+      },
+      "modelCoverage": {
+        "mech": "real-mech+mesh-derived",
+        "ai": "mesh-derived"
+      }
+    },
+    {
+      "stationId": "ZC",
+      "name": "庄村分洪闸",
+      "category": "gate",
+      "isCoreNode": true,
+      "river": "北苕溪·北湖西口",
+      "subbasin": "SL",
+      "county": "余杭区",
+      "lon": 119.93784,
+      "lat": 30.37256,
+      "thresholds": {
+        "warn": 6.2,
+        "guar": 7.2
+      },
+      "zqCurve": {
+        "type": "power",
+        "z0": 2.1,
+        "a": 0.072,
+        "b": 0.7,
+        "calibrated": false
+      },
+      "gateSpec": {
+        "controllableInMech": true,
+        "holes": 3,
+        "maxOpeningM": 3.5,
+        "maxDischargeM3s": 150
+      },
+      "aliases": {
+        "nodeKey": "ZC",
+        "legacyCode": "ZC",
+        "hydroLegacyCode": "63002705",
+        "platformCode": "63002705",
+        "mechModelKey": "ZC"
+      },
+      "modelCoverage": {
+        "mech": "real-mech",
+        "ai": "local-derived"
+      }
+    },
+    {
+      "stationId": "DQ",
+      "name": "德清大闸",
+      "category": "gate",
+      "isCoreNode": true,
+      "river": "导流港·东泄口门",
+      "subbasin": "PL",
+      "county": "德清县",
+      "lon": 120.0781,
+      "lat": 30.54506,
+      "thresholds": {
+        "warn": 3.6,
+        "guar": 4.5
+      },
+      "zqCurve": {
+        "type": "power",
+        "z0": 1.35,
+        "a": 0.055,
+        "b": 0.7,
+        "baseflowM3s": 10.0,
+        "calibrated": false
+      },
+      "gateSpec": {
+        "controllableInMech": true,
+        "holes": 12,
+        "maxOpeningM": 4.0,
+        "maxDischargeM3s": 420
+      },
+      "aliases": {
+        "nodeKey": "DQ",
+        "legacyCode": "30400169",
+        "platformCode": "63302300",
+        "waterNowKey": "DQ_SLU",
+        "mechModelKey": "30400169"
+      },
+      "modelCoverage": {
+        "mech": "real-mech+mesh-derived",
+        "ai": "mesh-derived"
+      }
+    },
+    {
+      "stationId": "LS",
+      "name": "洛舍大闸",
+      "category": "gate",
+      "isCoreNode": false,
+      "river": "东苕溪中游·洛舍漾口门",
+      "subbasin": "PL",
+      "county": "德清县",
+      "lon": 120.06849,
+      "lat": 30.62261,
+      "thresholds": {
+        "warn": 3.5,
+        "guar": 4.3
+      },
+      "gateSpec": {
+        "controllableInMech": true,
+        "holes": 5,
+        "maxOpeningM": 3.5,
+        "maxDischargeM3s": 180
+      },
+      "aliases": {
+        "legacyCode": "30400170",
+        "platformCode": "6331EC03",
+        "mechModelKey": "30400170"
+      },
+      "modelCoverage": {
+        "mech": "real-mech",
+        "ai": "local-derived"
+      }
+    },
+    {
+      "stationId": "GT_XX",
+      "name": "湘溪闸站",
+      "category": "gate",
+      "isCoreNode": false,
+      "river": "",
+      "subbasin": "PL",
+      "county": "德清县",
+      "lon": 120.05085,
+      "lat": 30.4721,
+      "thresholds": {
+        "warn": null,
+        "guar": null
+      },
+      "gateSpec": {
+        "controllableInMech": false
+      },
+      "aliases": {
+        "legacyCode": "30400158",
+        "platformCode": "6300EC20"
+      },
+      "modelCoverage": {
+        "mech": "not-modeled",
+        "ai": "not-modeled"
+      }
+    },
+    {
+      "stationId": "GT_BZQ",
+      "name": "八字桥闸",
+      "category": "gate",
+      "isCoreNode": false,
+      "river": "",
+      "subbasin": "PL",
+      "county": "德清县",
+      "lon": 120.03216,
+      "lat": 30.47918,
+      "thresholds": {
+        "warn": null,
+        "guar": null
+      },
+      "gateSpec": {
+        "controllableInMech": false
+      },
+      "aliases": {
+        "legacyCode": "30400159"
+      },
+      "modelCoverage": {
+        "mech": "not-modeled",
+        "ai": "not-modeled"
+      }
+    },
+    {
+      "stationId": "GT_WL",
+      "name": "五龙闸",
+      "category": "gate",
+      "isCoreNode": false,
+      "river": "",
+      "subbasin": "PL",
+      "county": "德清县",
+      "lon": 120.00146,
+      "lat": 30.4877,
+      "thresholds": {
+        "warn": null,
+        "guar": null
+      },
+      "gateSpec": {
+        "controllableInMech": false
+      },
+      "aliases": {
+        "legacyCode": "30400160",
+        "platformCode": "63003185"
+      },
+      "modelCoverage": {
+        "mech": "not-modeled",
+        "ai": "not-modeled"
+      }
+    },
+    {
+      "stationId": "GT_SB",
+      "name": "上柏闸",
+      "category": "gate",
+      "isCoreNode": false,
+      "river": "",
+      "subbasin": "PL",
+      "county": "德清县",
+      "lon": 119.95265,
+      "lat": 30.48552,
+      "thresholds": {
+        "warn": null,
+        "guar": null
+      },
+      "gateSpec": {
+        "controllableInMech": false
+      },
+      "aliases": {
+        "legacyCode": "30400161",
+        "platformCode": "6301EC15"
+      },
+      "modelCoverage": {
+        "mech": "not-modeled",
+        "ai": "not-modeled"
+      }
+    },
+    {
+      "stationId": "GT_HTQ",
+      "name": "横塘桥闸",
+      "category": "gate",
+      "isCoreNode": false,
+      "river": "",
+      "subbasin": "PL",
+      "county": "德清县",
+      "lon": 120.01252,
+      "lat": 30.54811,
+      "thresholds": {
+        "warn": null,
+        "guar": null
+      },
+      "gateSpec": {
+        "controllableInMech": false
+      },
+      "aliases": {
+        "legacyCode": "30400164"
+      },
+      "modelCoverage": {
+        "mech": "not-modeled",
+        "ai": "not-modeled"
+      }
+    },
+    {
+      "stationId": "GT_XF",
+      "name": "新丰闸站",
+      "category": "gate",
+      "isCoreNode": false,
+      "river": "",
+      "subbasin": "PL",
+      "county": "德清县",
+      "lon": 120.00869,
+      "lat": 30.54785,
+      "thresholds": {
+        "warn": null,
+        "guar": null
+      },
+      "gateSpec": {
+        "controllableInMech": false
+      },
+      "aliases": {
+        "legacyCode": "30400165",
+        "platformCode": "63028100"
+      },
+      "modelCoverage": {
+        "mech": "not-modeled",
+        "ai": "not-modeled"
+      }
+    },
+    {
+      "stationId": "GT_WYB",
+      "name": "万堰坝闸",
+      "category": "gate",
+      "isCoreNode": false,
+      "river": "",
+      "subbasin": "PL",
+      "county": "德清县",
+      "lon": 119.93358,
+      "lat": 30.54687,
+      "thresholds": {
+        "warn": null,
+        "guar": null
+      },
+      "gateSpec": {
+        "controllableInMech": false
+      },
+      "aliases": {
+        "legacyCode": "30400166",
+        "platformCode": "6301EC09"
+      },
+      "modelCoverage": {
+        "mech": "not-modeled",
+        "ai": "not-modeled"
+      }
+    },
+    {
+      "stationId": "GT_PDS",
+      "name": "蒲墩山闸",
+      "category": "gate",
+      "isCoreNode": false,
+      "river": "",
+      "subbasin": "PL",
+      "county": "德清县",
+      "lon": 119.9409,
+      "lat": 30.55961,
+      "thresholds": {
+        "warn": null,
+        "guar": null
+      },
+      "gateSpec": {
+        "controllableInMech": false
+      },
+      "aliases": {
+        "legacyCode": "30400171"
+      },
+      "modelCoverage": {
+        "mech": "not-modeled",
+        "ai": "not-modeled"
+      }
+    },
+    {
+      "stationId": "GT_SDN",
+      "name": "山东弄闸",
+      "category": "gate",
+      "isCoreNode": false,
+      "river": "",
+      "subbasin": "PL",
+      "county": "德清县",
+      "lon": 119.95794,
+      "lat": 30.56855,
+      "thresholds": {
+        "warn": null,
+        "guar": null
+      },
+      "gateSpec": {
+        "controllableInMech": false
+      },
+      "aliases": {
+        "legacyCode": "30400172",
+        "platformCode": "6301EC30"
+      },
+      "modelCoverage": {
+        "mech": "not-modeled",
+        "ai": "not-modeled"
+      }
+    }
+  ],
+  "aliasLookup": {
+    "QS": "QS",
+    "青山水库": "QS",
+    "青山": "QS",
+    "qingshan": "QS",
+    "63000600": "QS",
+    "QS_RSV": "QS",
+    "STZ": "STZ",
+    "水涛庄水库": "STZ",
+    "水涛庄": "STZ",
+    "shuitao": "STZ",
+    "63002550": "STZ",
+    "shuitaozhuang": "STZ",
+    "SL": "SL",
+    "四岭水库": "SL",
+    "四岭": "SL",
+    "siling": "SL",
+    "63003100": "SL",
+    "SL_RSV": "SL",
+    "DHK": "DHK",
+    "对河口水库": "DHK",
+    "对河口": "DHK",
+    "duihekou": "DHK",
+    "63003200": "DHK",
+    "PY": "PY",
+    "瓶窑站": "PY",
+    "瓶窑": "PY",
+    "63001200": "PY",
+    "PY_SEC": "PY",
+    "YH": "YH",
+    "余杭站": "YH",
+    "余杭": "YH",
+    "63001000": "YH",
+    "YH_STA": "YH",
+    "CL": "CL",
+    "长乐站": "CL",
+    "长乐": "CL",
+    "63002600": "CL",
+    "PB": "PB",
+    "潘板站": "PB",
+    "潘板": "PB",
+    "63023990": "PB",
+    "HJ": "HJ",
+    "何家陡门站": "HJ",
+    "何家陡门": "HJ",
+    "20220113": "HJ",
+    "63001100": "HJ",
+    "WJB": "WJB",
+    "汪家埠站": "WJB",
+    "汪家埠": "WJB",
+    "20191011": "WJB",
+    "6301AK58": "WJB",
+    "DQJ": "DQJ",
+    "德清交界口": "DQJ",
+    "3483": "DQJ",
+    "63001300": "DQJ",
+    "OUT": "OUT",
+    "杭长桥出口": "OUT",
+    "63002400": "OUT",
+    "BH": "BH",
+    "北湖分洪闸": "BH",
+    "北湖": "BH",
+    "63002700": "BH",
+    "NH": "NH",
+    "南湖分洪闸": "NH",
+    "南湖": "NH",
+    "63002500": "NH",
+    "ZC": "ZC",
+    "庄村分洪闸": "ZC",
+    "庄村": "ZC",
+    "63002705": "ZC",
+    "DQ": "DQ",
+    "德清大闸": "DQ",
+    "30400169": "DQ",
+    "63302300": "DQ",
+    "DQ_SLU": "DQ",
+    "LS": "LS",
+    "洛舍大闸": "LS",
+    "30400170": "LS",
+    "6331EC03": "LS",
+    "GT_XX": "GT_XX",
+    "湘溪闸站": "GT_XX",
+    "30400158": "GT_XX",
+    "6300EC20": "GT_XX",
+    "GT_BZQ": "GT_BZQ",
+    "八字桥闸": "GT_BZQ",
+    "30400159": "GT_BZQ",
+    "GT_WL": "GT_WL",
+    "五龙闸": "GT_WL",
+    "30400160": "GT_WL",
+    "63003185": "GT_WL",
+    "GT_SB": "GT_SB",
+    "上柏闸": "GT_SB",
+    "30400161": "GT_SB",
+    "6301EC15": "GT_SB",
+    "GT_HTQ": "GT_HTQ",
+    "横塘桥闸": "GT_HTQ",
+    "30400164": "GT_HTQ",
+    "GT_XF": "GT_XF",
+    "新丰闸站": "GT_XF",
+    "30400165": "GT_XF",
+    "63028100": "GT_XF",
+    "GT_WYB": "GT_WYB",
+    "万堰坝闸": "GT_WYB",
+    "30400166": "GT_WYB",
+    "6301EC09": "GT_WYB",
+    "GT_PDS": "GT_PDS",
+    "蒲墩山闸": "GT_PDS",
+    "30400171": "GT_PDS",
+    "GT_SDN": "GT_SDN",
+    "山东弄闸": "GT_SDN",
+    "30400172": "GT_SDN",
+    "6301EC30": "GT_SDN"
+  }
+}
